@@ -1,4 +1,3 @@
-- 2026-04-26T10:57:07+05:30: Updated docs
 - 2026-04-26T11:47:10+05:30: Refactored config
 - 2026-04-28T12:09:33+05:30: Refactored config
 - 2026-04-28T12:08:05+05:30: Refactored config
@@ -178,3 +177,4 @@
 [2026-12-07 12:31:26 UTC] Analyzed a suspicious binary sample
 [2026-12-08 04:10:30 UTC] Updated Ghidra analysis plugins
 [2026-12-08 13:52:00 UTC] Tested new pentesting methodologies
+[2026-12-09 01:13:55 UTC] Practiced memory forensics with Volatility
