@@ -1,4 +1,3 @@
-- 2026-06-07T13:00:49+05:30: Updated docs
 - 2026-06-07T19:44:57+05:30: Hardened CI pipeline
 - 2026-06-12T10:18:13+05:30: Security patch
 - 2026-06-14T12:20:14+05:30: Hardened CI pipeline
@@ -178,3 +177,4 @@
 [2026-12-18 19:37:11 UTC] Built automation scripts for recon
 [2026-12-19 08:50:10 UTC] Explored new Frida hooking scripts
 [2026-12-19 19:02:39 UTC] Reviewed mobile app attack surfaces
+[2026-12-20 08:56:11 UTC] Explored new exploit mitigation bypasses
